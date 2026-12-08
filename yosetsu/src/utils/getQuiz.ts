@@ -1,7 +1,6 @@
 
 
-export function getQuizData() {
-    const data = [
+const data = [
         {
             id: 1,
             question: "What is the capital of France?",
@@ -23,6 +22,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 2,
@@ -45,6 +45,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 3,
@@ -67,6 +68,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 4,
@@ -89,6 +91,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 5,
@@ -111,6 +114,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 6,
@@ -133,6 +137,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 7,
@@ -155,6 +160,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 8,
@@ -177,6 +183,7 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 9,
@@ -199,6 +206,7 @@ export function getQuizData() {
                     isCorrect: true
                 }
             ],
+            result: "unanswered"
         },
         {
             id: 10,
@@ -221,8 +229,25 @@ export function getQuizData() {
                     isCorrect: false
                 }
             ],
+            result: "unanswered"
         }
     ]
 
+export function getQuizData() {
     return data;
+}
+
+export function getPassedQuizCount() {
+    return data.filter(quiz => quiz.result === "correct").length;
+}
+
+export function updateQuizResults(quizId: number, result: "correct" | "incorrect" | "unanswered") {
+    data[quizId - 1].result = result;
+}
+
+export function resetQuizResults() {
+    data.map(quiz => {
+        quiz.result = "unanswered";
+    });
+    console.log(data);
 }

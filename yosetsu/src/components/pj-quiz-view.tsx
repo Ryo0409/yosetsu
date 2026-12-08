@@ -1,6 +1,6 @@
 import { PjText } from "@/components/pj-text";
 import { PjView } from "@/components/pj-view";
-import { getQuizData } from "@/utils/getQuiz";
+import { getQuizData, updateQuizResults } from "@/utils/getQuiz";
 import { useState } from "react";
 
 type PjQuizViewProps = {
@@ -17,8 +17,10 @@ export function PjQuizView({ quizId, onNext }: PjQuizViewProps) {
   const checkAnswer = (isCorrect: boolean) => {
     if (isCorrect) {
       setStatus("correct");
+      updateQuizResults(quizId, "correct");
     } else {
       setStatus("incorrect");
+      updateQuizResults(quizId, "incorrect");
     }
   };
 
