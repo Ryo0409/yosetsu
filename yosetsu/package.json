@@ -39,19 +39,21 @@
     "storybook": "^10.6.7"
   },
   "devDependencies": {
-    "@types/react": "~19.3.0",
-    "typescript": "~6.0.3",
-    "storybook": "^10.6.7",
-    "@storybook/react-native-web-vite": "^10.6.7",
     "@chromatic-com/storybook": "latest",
-    "@storybook/addon-vitest": "^10.6.7",
     "@storybook/addon-a11y": "^10.6.7",
     "@storybook/addon-docs": "^10.6.7",
-    "vite": "latest",
-    "vitest": "latest",
+    "@storybook/addon-vitest": "^10.6.7",
+    "@storybook/react-native-web-vite": "^10.6.7",
+    "@types/react": "~19.3.0",
     "@vitest/browser-playwright": "latest",
     "@vitest/coverage-v8": "latest",
-    "playwright": "latest"
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "playwright": "latest",
+    "storybook": "^10.6.7",
+    "typescript": "~6.0.3",
+    "vite": "latest",
+    "vitest": "latest"
   },
   "scripts": {
     "start": "expo start",

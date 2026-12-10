@@ -4,12 +4,13 @@ import { getQuizData } from "@/utils/getQuiz";
 export function useQuiz() {
     const [allQuizData, setAllQuizData] = useState(getQuizData());
     const [currentQuizIndex, setCurrentQuizIndex] = useState(0);
-
     const currentQuiz = allQuizData[currentQuizIndex];
 
     const goToNextQuiz = () => {
         if (currentQuizIndex < allQuizData.length - 1) {
             setCurrentQuizIndex(currentQuizIndex + 1);
+        } else if (currentQuizIndex === allQuizData.length - 1) {
+            setCurrentQuizIndex(-1);
         }
     };
 
@@ -21,6 +22,8 @@ export function useQuiz() {
 
     return {
         currentQuiz,
+        currentQuizIndex,
+        setCurrentQuizIndex,
         goToNextQuiz,
         goToPreviousQuiz,
     };
