@@ -6,6 +6,7 @@ export default function TabLayout() {
   return (
     <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
       <Stack>
+        <Stack.Screen name="index" options={{ title: "Top" }} />
         <Stack.Screen name="quiz/index" options={{ title: "Quiz" }} />
       </Stack>
     </ThemeProvider>
