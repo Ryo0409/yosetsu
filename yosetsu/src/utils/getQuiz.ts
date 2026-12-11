@@ -4,6 +4,7 @@ const data = [
         {
             id: 1,
             question: "What is the capital of France?",
+            explanation: "Paris is the capital and largest city of France.",
             options: [
                 {
                     value: "Berlin",
@@ -27,6 +28,7 @@ const data = [
         {
             id: 2,
             question: "What is the largest planet in our solar system?",
+            explanation: "Jupiter is the largest planet in our solar system.",
             options: [
                 {
                     value: "Earth",
@@ -50,6 +52,7 @@ const data = [
         {
             id: 3,
             question: "What is the chemical symbol for gold?",
+            explanation: "Gold's chemical symbol is Au, from its Latin name, aurum.",
             options: [
                 {
                     value: "Au",
@@ -73,6 +76,7 @@ const data = [
         {
             id: 4,
             question: "What is the smallest prime number?",
+            explanation: "2 is the smallest prime number because its only positive divisors are 1 and 2.",
             options: [
                 {
                     value: "0",
@@ -96,6 +100,7 @@ const data = [
         {
             id: 5,
             question: "What is the main ingredient in guacamole?",
+            explanation: "Guacamole is made primarily from mashed avocados.",
             options: [
                 {
                     value: "Tomato",
@@ -119,6 +124,7 @@ const data = [
         {
             id: 6,
             question: "What is the largest mammal in the world?",
+            explanation: "The blue whale is the largest mammal and the largest known animal on Earth.",
             options: [
                 {
                     value: "Elephant",
@@ -142,6 +148,7 @@ const data = [
         {
             id: 7,
             question: "What is the capital of Japan?",
+            explanation: "Tokyo is the capital of Japan and the seat of its government.",
             options: [
                 {
                     value: "Beijing",
@@ -165,6 +172,7 @@ const data = [
         {
             id: 8,
             question: "What is the hardest natural substance on Earth?",
+            explanation: "Diamond is the hardest naturally occurring mineral on the Mohs hardness scale.",
             options: [
                 {
                     value: "Gold",
@@ -188,6 +196,7 @@ const data = [
         {
             id: 9,
             question: "What is the largest ocean on Earth?",
+            explanation: "The Pacific Ocean is the largest ocean on Earth by surface area.",
             options: [
                 {
                     value: "Atlantic Ocean",
@@ -210,7 +219,8 @@ const data = [
         },
         {
             id: 10,
-            question: "What is the most widely spoken language in the world?",
+            question: "What is the most widely spoken language in the world by number of native speakers?",
+            explanation: "Mandarin Chinese has the most native speakers of any language.",
             options: [
                 {
                     value: "English",

@@ -1,16 +1,19 @@
-import { router, useRouter } from "expo-router";
+import { useQuiz } from "@/hooks/use-quiz";
+import { useRouter } from "expo-router";
 import { PjButton } from "./pj-button";
 import { PjQuizContent } from "./pj-quiz-content";
+import { PjQuizExplanation } from "./pj-quiz-explanation";
 import { PjQuizOption } from "./pj-quiz-option";
-import { useQuiz } from "@/hooks/use-quiz";
 
 export function PjQuiz() {
   const {
     currentQuiz,
     currentQuizIndex,
+    answered,
     setCurrentQuizIndex,
     goToNextQuiz,
     goToPreviousQuiz,
+    answerCurrentQuiz,
   } = useQuiz();
 
   const router = useRouter();
@@ -32,10 +35,20 @@ export function PjQuiz() {
               key={index}
               option={option.value}
               isCorrect={option.isCorrect}
-              onSelect={(isCorrect) => console.log(isCorrect)}
+              onSelect={(isCorrect) => {
+                answerCurrentQuiz(isCorrect);
+              }}
             />
           ))}
-          <PjButton title="Next Question" onPress={goToNextQuiz} />
+          {answered && (
+            <>
+              <PjQuizExplanation
+                result={currentQuiz.result}
+                explanation={currentQuiz.explanation}
+              />
+              <PjButton title="Next Question" onPress={goToNextQuiz} />
+            </>
+          )}
         </>
       )}
       <PjButton title="Previous Question" onPress={goToPreviousQuiz} />
