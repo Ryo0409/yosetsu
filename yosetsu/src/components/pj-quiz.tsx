@@ -23,6 +23,12 @@ function CompletionIllustration() {
 }
 
 export function PjQuiz() {
+  const router = useRouter();
+
+  return <PjQuizScreen onBack={() => router.back()} />;
+}
+
+export function PjQuizScreen({ onBack }: { onBack: () => void }) {
   const {
     currentQuiz,
     currentQuizIndex,
@@ -33,11 +39,9 @@ export function PjQuiz() {
     answerCurrentQuiz,
   } = useQuiz();
 
-  const router = useRouter();
-
   const resetQuiz = () => {
     setCurrentQuizIndex(0);
-    router.back();
+    onBack();
   };
 
   return (
